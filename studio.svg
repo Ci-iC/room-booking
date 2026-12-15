@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 188" fill="none">
+<defs>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#9bc9ff"/><stop offset="1" stop-color="#ecf6ff"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e3eeff"/></linearGradient>
+ <linearGradient id="seat" x2=".5" y2="1"><stop stop-color="#619ffb"/><stop offset="1" stop-color="#2d65dc"/></linearGradient>
+ <g id="chair">
+  <path d="M1 6Q1 0 8 0H38Q45 0 46 7L50 40H7Z" fill="url(#seat)"/>
+  <path d="M8 40H59Q64 40 64 45Q64 49 59 49H13Q8 49 8 45Z" fill="#2459be"/>
+  <path d="M33 49V68M15 73L33 68L51 73M33 68V76" stroke="#234a9f" stroke-linecap="round" stroke-width="4"/>
+ </g>
+</defs>
+<path d="M77 162V20Q77 14 84 14H283Q291 14 291 21V162" fill="url(#glass)" stroke="white" stroke-width="6"/>
+<path fill="#98bef6" opacity=".48" d="M80 103V68H106V87H120V62H145V104H163V89H190V75H208V92H242V61H266V84H288V148H80Z"/>
+<path d="M147 15V151M218 15V151M78 49H287M76 153H292" stroke="white" stroke-width="5"/>
+<path d="M85 43L108 20M104 43L127 20M232 74L248 58" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="181" cy="167" rx="169" ry="10" fill="#90b5ee" opacity=".4"/>
+<path d="M42 137Q45 94 20 83M42 136Q43 95 56 72M43 130Q47 109 68 98" stroke="#198781" stroke-width="3"/>
+<path d="M45 107Q33 83 58 63Q69 87 45 107M36 109Q3 103 12 77Q33 80 36 109M47 122Q51 98 75 95Q71 116 47 122M39 125Q27 106 5 111Q13 129 39 125" fill="#2bb2a1"/>
+<path d="M25 129H62L57 160Q56 164 52 164H35Q31 164 30 160Z" fill="#fff"/><path d="M48 129H62L57 161Q56 164 52 164H43Z" fill="#ccdeff"/>
+<use href="#chair" transform="translate(117 69) scale(.93)"/><use href="#chair" transform="translate(267 69) scale(-.93 .93)"/>
+<path d="M137 114L126 161M242 114L253 161" stroke="#244786" stroke-width="8" stroke-linecap="round"/>
+<path d="M96 110H288V117Q288 122 279 122H105Q96 122 96 117Z" fill="#5486e8"/>
+<path d="M99 107L128 94H256L285 107Q294 114 280 114H104Q90 114 99 107" fill="url(#desk)"/>
+<path d="M169 104H210L217 80H176Z" fill="#4371cc"/><path d="M158 104H211" stroke="#234a94" stroke-width="3" stroke-linecap="round"/>
+<circle cx="193" cy="92" r="2.3" fill="white"/>
+<path d="M238 89H249L247 101H240Z" fill="#fc9f50"/><path d="M237 89H250" stroke="white" stroke-width="3"/>
+<use href="#chair" transform="translate(73 91)"/><use href="#chair" transform="translate(310 91) scale(-1 1)"/>
+<path d="M118 0V24M254 0V24" stroke="#244786" stroke-width="2.5"/>
+<g fill="#2352b3"><path d="M98 37Q118 4 138 37Z"/><path d="M234 37Q254 4 274 37Z"/></g>
+<path d="M109 37H127Q118 51 109 37M245 37H263Q254 51 245 37" fill="#ffca76"/>
+</svg>
